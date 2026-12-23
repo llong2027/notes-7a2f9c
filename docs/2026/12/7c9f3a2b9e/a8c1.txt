@@ -81,7 +81,7 @@ CCTV央视台球,http://113.195.172.192:1808/hls/20/index.m3u8
 邵氏电影,http://107.150.60.122/live/lbssdy.m3u8
 邵氏武侠,http://107.150.60.122/live/lbsswx.m3u8
 邵氏动作,http://107.150.60.122/live/lbssdz.m3u8
-邵氏喜剧,http://198.204.228.26/live/lbssxj.m3u8
+邵氏喜剧,http://107.150.60.122/live/lbssxj.m3u8
 熊猫频道,#genre#
 熊猫频道1,https://gcwbndali.v.myalicdn.com/gcwbnd/ipanda_2td.m3u8
 熊猫频道2,https://gcwbndcnc.v.wscdns.com/gcwbnd/xiongmao01_2/index.m3u8
