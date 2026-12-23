@@ -65,7 +65,7 @@ CCTV-8K 超高清,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
 广东少儿,http://112.92.129.96:9898/hls/131/index.m3u8
 福建少儿,http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 北京卡酷少儿,http://107.150.60.122/live/btvkk.m3u8
-付费频道,#genre#
+影视频道,#genre#
 CHC动作电影,http://113.195.172.192:1808/hls/12/index.m3u8
 CHC影迷电影,http://113.195.172.192:1808/hls/13/index.m3u8
 CHC家庭影院,http://113.195.172.192:1808/hls/14/index.m3u8
