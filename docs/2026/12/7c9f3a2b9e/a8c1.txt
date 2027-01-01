@@ -44,7 +44,7 @@ CCTV-17 农业农村,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-H
 吉林卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
 山西卫视,http://107.150.60.122/live/sxwshd.m3u8
 宁夏卫视,http://112.92.129.95:9898/hls/68/index.m3u8
-青海卫视,http://www.frankgb.cn:4022/udp/239.49.0.81:8000
+青海卫视,http://8.138.214.88:1905/relay/qinghai-qhws.m3u8
 新疆卫视,http://112.92.129.95:9898/hls/61/index.m3u8
 西藏卫视,http://112.92.129.95:9898/hls/65/index.m3u8
 甘肃卫视,http://www.frankgb.cn:4022/udp/239.49.0.250:8000
