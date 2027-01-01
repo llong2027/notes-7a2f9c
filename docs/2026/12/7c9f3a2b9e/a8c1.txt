@@ -48,7 +48,7 @@ CCTV-17 农业农村,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-H
 新疆卫视,http://112.92.129.95:9898/hls/61/index.m3u8
 西藏卫视,http://112.92.129.95:9898/hls/65/index.m3u8
 甘肃卫视,http://www.frankgb.cn:4022/udp/239.49.0.250:8000
-厦门卫视,http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
+厦门卫视,http://198.204.228.26/live/xmws.m3u8
 海峡卫视,http://107.150.60.122/live/hxws.m3u8
 农林卫视,http://198.204.228.26/live/snnl.m3u8
 兵团卫视,http://112.92.129.95:9898/hls/77/index.m3u8
