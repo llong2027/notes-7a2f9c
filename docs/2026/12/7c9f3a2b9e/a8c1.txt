@@ -61,7 +61,7 @@ CCTV-17 农业农村,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-H
 金鹰卡通,http://218.77.84.102:85/tsfile/live/153/2009_1.m3u8?key=txiptv
 嘉佳卡通,http://112.92.129.96:9898/hls/12/index.m3u8
 广东少儿,http://112.92.129.96:9898/hls/131/index.m3u8
-福建少儿,http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
+福建少儿,http://cmhiott.hvs.fj.chinamobile.com/PLTV/88888888/224/3221227194/index.m3u8
 北京卡酷少儿,http://107.150.60.122/live/btvkk.m3u8
 数字频道,#genre#
 CHC动作电影,http://113.195.172.192:1808/hls/12/index.m3u8
